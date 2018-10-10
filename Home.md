@@ -1,4 +1,4 @@
-This the first day I write something !
+This is the first day I write something !
 
 From now on , I will write things everyday. The things include ideas,learn notes,dairy etc.
 
